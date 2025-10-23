@@ -1,0 +1,73 @@
+# Audiveris Configuration Template
+# 
+# This file contains common Audiveris settings for PDF to MusicXML conversion
+# Copy this to audiveris-config.xml and customize as needed
+#
+# For full configuration options, see:
+# https://audiveris.github.io/audiveris/advanced/configuration/
+
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<application xmlns="http://www.audiveris.org/audiveris/application/5.3">
+    <!-- OCR Settings -->
+    <omr>
+        <!-- Default DPI for image processing -->
+        <defaultTargetDpi>300</defaultTargetDpi>
+        
+        <!-- Language for text recognition -->
+        <defaultLanguage>en</defaultLanguage>
+        
+        <!-- Staff line thickness tolerance -->
+        <staffLineThickness>2.0</staffLineThickness>
+        
+        <!-- Minimum staff height in pixels -->
+        <minStaffHeight>50</minStaffHeight>
+    </omr>
+    
+    <!-- Output Settings -->
+    <output>
+        <!-- Export format (mxl = compressed MusicXML) -->
+        <defaultFormat>mxl</defaultFormat>
+        
+        <!-- Include positioning data -->
+        <includePositions>true</includePositions>
+        
+        <!-- Compression level for MXL files -->
+        <compressionLevel>6</compressionLevel>
+    </output>
+    
+    <!-- Processing Options -->
+    <processing>
+        <!-- Use parallel processing -->
+        <useParallel>true</useParallel>
+        
+        <!-- Maximum number of parallel threads -->
+        <maxThreads>4</maxThreads>
+        
+        <!-- Timeout for processing (seconds) -->
+        <timeout>300</timeout>
+    </processing>
+    
+    <!-- Quality Settings -->
+    <quality>
+        <!-- Strictness level (0-100, higher = more strict) -->
+        <strictness>50</strictness>
+        
+        <!-- Minimum confidence for symbol recognition -->
+        <minConfidence>0.5</minConfidence>
+        
+        <!-- Use shape classification -->
+        <useShapeClassification>true</useShapeClassification>
+    </quality>
+    
+    <!-- Debug Options -->
+    <debug>
+        <!-- Save intermediate processing images -->
+        <saveIntermediateImages>false</saveIntermediateImages>
+        
+        <!-- Verbose logging -->
+        <verboseLogging>false</verboseLogging>
+        
+        <!-- Show processing steps -->
+        <showSteps>false</showSteps>
+    </debug>
+</application>

@@ -1,0 +1,31 @@
+# Audiveris PDF to MusicXML Project
+
+# Ignore temporary files
+*.tmp
+*.temp
+.audiveris/
+audiveris.log
+
+# Ignore large output files (optional - remove these lines if you want to track outputs)
+# output-musicxml/*.mxl
+# output-musicxml/*.xml
+# output-musicxml/*.mid
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*.bak
+*~
+
+# Test files (optional)
+test-*
+sample-*
